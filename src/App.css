@@ -1,0 +1,86 @@
+body {
+  background-color: #e9e9e9;
+}
+
+/* Title */
+/* Title centered */
+h1 {
+  font-weight: bold;
+  font-size: 48px;
+  color: #333;
+  text-align: center;
+  /* Center the title */
+}
+
+/* Input section spacing */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  /* Adds space between task, date, and button */
+}
+
+/* Input fields */
+input.form-control {
+  background-color: #5e5c5c;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  width: 100%;
+  /* Ensure consistent sizing */
+}
+
+
+/* Input fields */
+
+
+input::placeholder {
+  color: #bbb;
+}
+
+/* Add button */
+.btn-success {
+  background-color: #1e7e34;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Todo row horizontal layout */
+.todo-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  /* spacing between items */
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Task text */
+.task-text {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Date */
+.date-text {
+  color: gray;
+}
+
+/* Book button */
+.book-btn {
+  background-color: #007bff;
+  color: white;
+  border-radius: 8px;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border-radius: 8px;
+}
